@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-27T02:48:42.844+0000",
+  "lastUpdated": "2026-12-29T22:56:55.764+0000",
   "menus": [
     {
       "name": "Traditional Items",
@@ -2039,6 +2039,74 @@
               "name": "Grand Feast NON-VEG",
               "description": "",
               "price": 159,
+              "image": null,
+              "tags": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "New Year Feasts",
+      "groups": [
+        {
+          "name": "Silver",
+          "items": [
+            {
+              "guid": "be8c6b0d-e6f8-4519-a9c8-b6627e661e76",
+              "name": "Silver: Veg",
+              "description": "",
+              "price": 149,
+              "image": null,
+              "tags": []
+            },
+            {
+              "guid": "d133a2df-f639-4218-b13c-fae64784af25",
+              "name": "Silver: Non Veg",
+              "description": "",
+              "price": 159,
+              "image": null,
+              "tags": []
+            }
+          ]
+        },
+        {
+          "name": "Gold",
+          "items": [
+            {
+              "guid": "65031eee-5c32-4cf5-90d1-8c325f3ac9b4",
+              "name": "Gold: Veg",
+              "description": "",
+              "price": 279,
+              "image": null,
+              "tags": []
+            },
+            {
+              "guid": "093a2efe-5c92-4844-a660-5e3bfc9e0b90",
+              "name": "Gold: Non-Veg",
+              "description": "",
+              "price": 299,
+              "image": null,
+              "tags": []
+            }
+          ]
+        },
+        {
+          "name": "Platinum",
+          "items": [
+            {
+              "guid": "beb61e81-8483-4e8a-9b6b-77c7e26a2c9c",
+              "name": "Platinum: Veg",
+              "description": "",
+              "price": 459,
+              "image": null,
+              "tags": []
+            },
+            {
+              "guid": "01a814f1-f3ba-4838-97e6-faa237eaf7b4",
+              "name": "Platinum: Non Veg",
+              "description": "",
+              "price": 509,
               "image": null,
               "tags": []
             }
